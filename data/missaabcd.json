@@ -1,0 +1,30 @@
+{
+  "application": "GatOS Video Manager 2.0",
+  "version": "2.0.1",
+  "format": "RAW",
+  "width": 128,
+  "height": 64,
+  "fps": 8.0,
+  "frame_interval_ms": 125.0,
+  "frame_count": 759,
+  "duration_seconds": 94.875,
+  "bytes_per_frame": 1024,
+  "data_bytes": 777216,
+  "pixel_format": "1-bit monochrome, row-major, each row MSB-first, bit 1 = white",
+  "source": "Aprende el Abecedario con Missa.mp4",
+  "source_start_frame": 0,
+  "source_end_frame": 2840,
+  "dithering": "Burkes",
+  "threshold": 128,
+  "clahe": false,
+  "fit": "Mantener proporción (bandas)",
+  "oled_hardware": {
+    "controller": "SSD1306",
+    "contrast": 128,
+    "arduino_apply": "display.setContrast(128);",
+    "note": "Aplicar desde el firmware ESP8266; no altera los datos RAW del video."
+  },
+  "header_bytes": 0,
+  "data_file": "missaabcd.BIN",
+  "littlefs_tip": "Para el reproductor RAW, usa BIN RAW + JSON y nombra el BIN como video.bin."
+}

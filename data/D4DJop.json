@@ -1,0 +1,17 @@
+{
+  "format": "RAW",
+  "width": 128,
+  "height": 64,
+  "fps": 8.0,
+  "frame_interval_ms": 125,
+  "frame_count": 761,
+  "duration_seconds": 95.125,
+  "bytes_per_frame": 1024,
+  "pixel_format": "1-bit monochrome, row-major, MSB-first, bit 1 = white",
+  "source": "D4DJ First Mix OPENING.mp4",
+  "data_file": "D4DJop.bin",
+  "header_bytes": 0,
+  "dithering": "Atkinson",
+  "preview_palette": "OLED blanco y negro",
+  "note": "Las paletas de color son solo de previsualizacion; el arreglo PROGMEM exportado es 1-bit para SSD1306."
+}
